@@ -46,6 +46,7 @@ Notes:
 * Brand ID: (replace with your brand ID, should be several digit e.g. 222) 
 * Payment mode: there are three options to choose: Iframe/Redirect/HostedPaypage
 * Payment action: select PURCHASE to process normal sales or AUTH to process authorizations which must be captured or voided afterwards.
+* Logging: tick this box to log the transaction callback and Check Status responses. It is recommended to have this enabled.
 
 ## Captures
 To capture a transaction, find the transaction you need to capture in the Orders section. To be eligible for capture it must have a status of "On hold".
