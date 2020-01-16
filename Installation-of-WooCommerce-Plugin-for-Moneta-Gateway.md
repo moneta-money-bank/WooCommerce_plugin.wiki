@@ -72,7 +72,7 @@ To carry out a refund is simple.
 2.	Click on the order which you want to make the refund, then it goes to the order detail page:
 ![refunds2](https://user-images.githubusercontent.com/20408449/64356485-ddb65b00-cffa-11e9-9511-5e76ae61bff4.png)
 
-3.	Click on the button ‘Refund’, then the refund detail section will appear, it supports full refund as well as partial refund, you can do the refund now:
+3.	Click on the button ‘Refund’, then the refund detail section will appear, you can either enter the quantity of the product to refund or enter the amount in the box below the item.
 ![refunds3](https://user-images.githubusercontent.com/20408449/64356614-0ccccc80-cffb-11e9-9727-36f2ab8a077d.png)
  
 4.	This can be verified in the merchant's back office tool also.
